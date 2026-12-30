@@ -1,0 +1,159 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main Background */
+body {
+  background: linear-gradient(135deg, #000000, #353535);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  padding: 15px;
+}
+
+/* Calculator Card */
+#Body {
+  background-color: #1f1f1f;
+  width: 350px;
+  max-width: 100%;
+  padding: 20px 15px;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+  border: 3px solid black;
+}
+
+/* Display Screen */
+#Display {
+  background-color: #000000;
+  width: 100%;
+  min-height: 90px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 15px;
+  overflow: hidden;
+}
+
+/* Display Number */
+#Number {
+  color: white;
+  text-align: right;
+  font-size: 2rem;
+  font-family: Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+/* Button Rows */
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* All Buttons */
+.operator {
+  width: 100%;
+  height: 60px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: white;
+  background-color: #353535;
+  border: 1px solid #505050;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+.operator:hover {
+  background-color: #555555;
+}
+
+/* Click Effect */
+.operator:active {
+  transform: scale(0.94);
+  background-color: #777777;
+}
+
+/* Orange Operator Buttons */
+#Divide,
+#Multiply,
+#Subtract,
+#Addition,
+#Ans {
+  background-color: #666666;
+  border: none;
+  color: #ffb74d;
+}
+
+#Divide:hover,
+#Multiply:hover,
+#Subtract:hover,
+#Addition:hover,
+#Ans:hover {
+  background-color: #414040;
+}
+
+/* AC and DEL Buttons */
+#AC,
+#DEL {
+  background-color: #555555;
+  color: #ffb74d;
+  border: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  #Body {
+    width: 95%;
+    max-width: 350px;
+    padding: 18px 12px;
+  }
+
+  #Display {
+    min-height: 85px;
+  }
+
+  #Number {
+    font-size: 1.7rem;
+  }
+
+  .row {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .operator {
+    height: 55px;
+    font-size: 1.2rem;
+    border-radius: 13px;
+  }
+}
+
+/* Very Small Mobile */
+@media (max-width: 350px) {
+  #Body {
+    padding: 12px 8px;
+  }
+
+  .row {
+    gap: 6px;
+  }
+
+  .operator {
+    height: 48px;
+    font-size: 1rem;
+  }
+}
